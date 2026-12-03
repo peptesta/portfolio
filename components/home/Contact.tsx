@@ -1,3 +1,4 @@
+import CopyEmail from "./CopyEmail";
 import Reveal from "./Reveal";
 import { T } from "@/lib/i18n";
 
@@ -33,12 +34,7 @@ export default function Contact() {
               {s.label}
             </a>
           ))}
-          <a
-            href="mailto:sonsycomb@gmail.com"
-            className="rounded-full bg-white px-5 py-2 font-mono text-[11px] uppercase tracking-widest text-black"
-          >
-            <T>Contact me</T>
-          </a>
+          <CopyEmail />
         </Reveal>
       </div>
       {/* torna in cima: lo scorrimento è morbido grazie a scroll-behavior */}

@@ -157,6 +157,8 @@ export const es: Record<string, string> = {
     "Hablemos",
   "Contact me":
     "Escríbeme",
+  "Copied":
+    "Copiado",
   "Portfolio · All rights reserved":
     "Portfolio · Todos los derechos reservados",
   "Back home":
